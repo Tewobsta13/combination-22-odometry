@@ -139,3 +139,9 @@ Note: The evaluation script currently uses experiment output paths configured fo
 1. P. Geneva, K. Eckenhoff, W. Lee, Y. Yang, and G. Huang, "OpenVINS: A Research Platform for Visual-Inertial Estimation," IEEE International Conference on Robotics and Automation (ICRA), 2020.
 
 2. A. Rosinol, M. Abate, Y. Chang, and L. Carlone, "Kimera: An Open-Source Library for Real-Time Metric-Semantic Localization and Mapping," IEEE International Conference on Robotics and Automation (ICRA), 2020.
+
+## RViz Experiment Recording
+
+The following video documents the OpenVINS experiment, including the RViz visualization during the Vicon Room 1 `V1_01_easy` sequence.
+
+[Watch the OpenVINS RViz experiment recording](evidence/openvins_rviz_demo.mp4)
