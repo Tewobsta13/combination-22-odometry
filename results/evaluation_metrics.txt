@@ -1,0 +1,15 @@
+OpenVINS - Vicon trajectory evaluation
+Dataset: Vicon Room 1, V1_01_easy
+Alignment: rigid SE(3), no scale adjustment
+ATE: translational RMSE after alignment
+RPE: translational RMSE at approximately 1 second
+
+Matched samples: 2783
+Time range: 1403715278.865340 to 1403715417.963200
+ATE RMSE: 0.194197 m
+ATE mean: 0.173339 m
+ATE median: 0.160683 m
+ATE maximum: 0.515078 m
+RPE 1-second RMSE: 0.067245 m
+RPE 1-second mean: 0.053869 m
+RPE valid pairs: 2745
